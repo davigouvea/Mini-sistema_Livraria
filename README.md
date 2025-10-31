@@ -1,7 +1,9 @@
 **Sistema de Gerenciamento de Livraria**
+
 Projeto acadêmico desenvolvido em Python para a disciplina de Topicos Especiais de Software. O sistema simula o gerenciamento básico de uma livraria, permitindo cadastrar livros, listar o estoque e processar vendas.
 
 **Funcionalidades**
+
 O sistema opera via console e oferece as seguintes opções:
 
 Cadastrar Livros: Adiciona novos livros ao sistema (Título, Autor, Preço e Estoque).
@@ -19,6 +21,7 @@ Atualização de Estoque: O estoque é debitado automaticamente (-=) após cada 
 
 
 **Como Rodar o Projeto**
+
 Certifique-se de ter o Python 3.x instalado.
 
 Clone este repositório:
